@@ -156,6 +156,12 @@
 			"text": "ТОЛСТЫЙ",
 			"sourceColor": "84 218 244",
 			"targetColor": "84 94 182"
+		},
+		{
+			"steamid64": "76561198288488330",
+			"text": "Cascade",
+			"sourceColor": "0 10 210",
+			"targetColor": "0 145 240"
 		}
 	]
 }
