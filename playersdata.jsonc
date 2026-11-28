@@ -162,6 +162,12 @@
 			"text": "Cascade",
 			"sourceColor": "0 10 210",
 			"targetColor": "0 145 240"
+		},
+		{
+			"steamid64": "76561199890018431",
+			"text": "SPONSOR",
+			"sourceColor": "255 155 0",
+			"targetColor": "221 0 0"
 		}
 	]
 }
