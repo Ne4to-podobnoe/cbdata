@@ -177,7 +177,8 @@
 			"tag_text": "DEVELOPER &w[]&i[GFX/Emojis/cat5.png] &i[GFX/Emojis/RoflanEbalo.png]",
 			"tag_sourceColor": "255 0 0",
 			"tag_targetColor": "84 94 182",
-			"description": "Разраб этой игры/Dev of this game &i[GFX/Emojis/RoflanEbalo.png]"
+			"description": "Разраб этой игры/Dev of this game &i[GFX/Emojis/RoflanEbalo.png]",
+			"banner": "test.png"
 		}
 	]
 }
