@@ -169,5 +169,15 @@
 			"sourceColor": "255 155 0",
 			"targetColor": "221 0 0"
 		}
+	],
+	"info":
+	[
+		{
+			"steamid64": "76561198175577305",
+			"tag_text": "DEVELOPER &w[]&i[GFX/Emojis/cat5.png] &i[GFX/Emojis/RoflanEbalo.png]",
+			"tag_sourceColor": "255 0 0",
+			"tag_targetColor": "84 94 182",
+			"description": "Разраб этой игры/Dev of this game &i[GFX/Emojis/RoflanEbalo.png]"
+		}
 	]
 }
