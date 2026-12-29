@@ -170,8 +170,7 @@
 			"targetColor": "221 0 0"
 		}
 	],
-	"info":
-	[
+	"info": [
 		{
 			"steamid64": "76561198175577305",
 			"tag_text": "DEVELOPER &w[]&i[GFX/Emojis/cat5.png] &i[GFX/Emojis/RoflanEbalo.png]",
@@ -179,6 +178,222 @@
 			"tag_targetColor": "84 94 182",
 			"description": "Разраб этой игры/Dev of this game &i[GFX/Emojis/RoflanEbalo.png]",
 			"banner": "test.png"
+		},
+		{
+			"steamid64": "76561198168554766",
+			"tag_text": "DEVELOPER",
+			"tag_sourceColor": "34 177 76",
+			"tag_targetColor": "135 153 226",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198880322045",
+			"tag_text": "&w[]&i[GFX/Emojis/AngryEbalo.png] &i[GFX/Emojis/RoflanEbalo.png] &i[GFX/Emojis/RoflanEbalo.png] &i[GFX/Emojis/RoflanEbalo.png] &i[GFX/Emojis/RoflanEbalo.png] &i[GFX/Emojis/AngryEbalo.png]",
+			"tag_sourceColor": "97 45 52",
+			"tag_targetColor": "112 34 55",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198080732914",
+			"tag_text": "DEVELOPER",
+			"tag_sourceColor": "125 249 255",
+			"tag_targetColor": "75 0 130",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198127276643",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "0 0 0",
+			"tag_targetColor": "50 50 50",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198251085740",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199174240098",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198386444303",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198123473607",
+			"tag_text": "FURRY",
+			"tag_sourceColor": "84 218 244",
+			"tag_targetColor": "84 94 182",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199408307707",
+			"tag_text": "DEVELOPER",
+			"tag_sourceColor": "84 94 182",
+			"tag_targetColor": "255 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199804902097",
+			"tag_text": "GUARD",
+			"tag_sourceColor": "84 94 182",
+			"tag_targetColor": "255 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199511893992",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199069419863",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199104808512",
+			"tag_text": "Pony",
+			"tag_sourceColor": "255 188 125",
+			"tag_targetColor": "125 255 250",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198278897485",
+			"tag_text": "Wiki editor",
+			"tag_sourceColor": "255 188 125",
+			"tag_targetColor": "255 188 125",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199152274553",
+			"tag_text": "Wiki editor",
+			"tag_sourceColor": "255 188 125",
+			"tag_targetColor": "255 188 125",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199222134432",
+			"tag_text": "Wiki editor",
+			"tag_sourceColor": "255 188 125",
+			"tag_targetColor": "255 188 125",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199121733396",
+			"tag_text": "Wiki editor",
+			"tag_sourceColor": "255 188 125",
+			"tag_targetColor": "255 188 125",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199094999442",
+			"tag_text": "&i[GFX/Emojis/ci_internal.png] Delta Command &i[GFX/Emojis/ci_twie.png]",
+			"tag_sourceColor": "255 37 37",
+			"tag_targetColor": "152 29 10",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198862190242",
+			"tag_text": "Math",
+			"tag_sourceColor": "55 0 9",
+			"tag_targetColor": "150 2 27",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199072945830",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199120739380",
+			"tag_text": "Master Fighter",
+			"tag_sourceColor": "139 0 255",
+			"tag_targetColor": "139 0 255",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199523845172",
+			"tag_text": "Wiki editor",
+			"tag_sourceColor": "255 188 125",
+			"tag_targetColor": "255 188 125",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199344002417",
+			"tag_text": "Hoster",
+			"tag_sourceColor": "190 255 125",
+			"tag_targetColor": "190 255 125",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199014847917",
+			"tag_text": "PATRON",
+			"tag_sourceColor": "128 0 0",
+			"tag_targetColor": "218 165 32",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199507468179",
+			"tag_text": "ТОЛСТЫЙ",
+			"tag_sourceColor": "84 218 244",
+			"tag_targetColor": "84 94 182",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561198288488330",
+			"tag_text": "Cascade",
+			"tag_sourceColor": "0 10 210",
+			"tag_targetColor": "0 145 240",
+			"description": "",
+			"banner": ""
+		},
+		{
+			"steamid64": "76561199890018431",
+			"tag_text": "SPONSOR",
+			"tag_sourceColor": "255 155 0",
+			"tag_targetColor": "221 0 0",
+			"description": "",
+			"banner": ""
 		}
 	]
 }
