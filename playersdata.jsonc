@@ -165,9 +165,9 @@
 		},
 		{
 			"steamid64": "76561199890018431",
-			"text": "SPONSOR",
-			"sourceColor": "255 155 0",
-			"targetColor": "221 0 0"
+			"text": "&i[GFX/Emojis/s0mpl.png] artemism lowskill &i[GFX/Emojis/s0mpl.png]",
+			"sourceColor": "255 0 0",
+			"targetColor": "84 94 182"
 		}
 	],
 	"info": [
@@ -389,9 +389,9 @@
 		},
 		{
 			"steamid64": "76561199890018431",
-			"tag_text": "SPONSOR",
-			"tag_sourceColor": "255 155 0",
-			"tag_targetColor": "221 0 0",
+			"tag_text": "&i[GFX/Emojis/s0mpl.png] artemism lowskill &i[GFX/Emojis/s0mpl.png]",
+			"tag_sourceColor": "255 0 0",
+			"tag_targetColor": "84 94 182"
 			"description": "",
 			"banner": ""
 		}
